@@ -1,0 +1,5 @@
+org\acme\store\resource\ProductResource.class
+org\acme\MyEntity.class
+org\acme\store\entity\Product.class
+org\acme\GreetingResource.class
+org\acme\store\repository\ProductRepository.class
